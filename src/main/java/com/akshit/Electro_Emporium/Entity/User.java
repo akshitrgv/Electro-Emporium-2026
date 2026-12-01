@@ -14,7 +14,7 @@ import org.hibernate.annotations.Collate;
 @Builder
 @Entity
 @Table(name="users")
-public class User {
+public class User{
     @Id
     @Column(name="userid")
     private int userId;
